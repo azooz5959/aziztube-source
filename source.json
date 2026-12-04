@@ -23,6 +23,15 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "5",
+          "date": "2026-12-04T16:23:42Z",
+          "localizedDescription": "إصلاح اختيار الجودة، الصوت العربي تلقائيًا، تسجيل المشاهدة في سجل يوتيوب، إصلاحات في المشغّل والواجهة",
+          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-5/AzizTube.ipa",
+          "size": 780866,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "4",
           "date": "2026-12-04T16:03:43Z",
           "localizedDescription": "بدون إعلانات، تشغيل بالخلفية، PiP، تحميل، Liquid Glass",
@@ -32,10 +41,10 @@
         }
       ],
       "version": "1.1",
-      "versionDate": "2026-12-04T16:03:43Z",
-      "versionDescription": "بدون إعلانات، تشغيل بالخلفية، PiP، تحميل، Liquid Glass",
-      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-4/AzizTube.ipa",
-      "size": 764426
+      "versionDate": "2026-12-04T16:23:42Z",
+      "versionDescription": "إصلاح اختيار الجودة، الصوت العربي تلقائيًا، تسجيل المشاهدة في سجل يوتيوب، إصلاحات في المشغّل والواجهة",
+      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-5/AzizTube.ipa",
+      "size": 780866
     }
   ],
   "news": []
