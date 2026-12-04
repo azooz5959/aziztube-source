@@ -1,0 +1,24 @@
+{
+  "name": "AzizTube",
+  "identifier": "app.aziztube.source",
+  "subtitle": "عزيز تيوب: يوتيوب بدون إعلانات",
+  "description": "مصدر تحديثات عزيز تيوب للآيفون.",
+  "iconURL": "https://raw.githubusercontent.com/azooz5959/aziztube-source/main/icon.png",
+  "tintColor": "#F54545",
+  "apps": [
+    {
+      "name": "AzizTube",
+      "bundleIdentifier": "app.aziztube.ios",
+      "developerName": "Aziz",
+      "subtitle": "يوتيوب بدون إعلانات، تشغيل بالخلفية، تحميل",
+      "localizedDescription": "عزيز تيوب: بدون إعلانات، تشغيل في الخلفية، صورة داخل صورة، تحميل المقاطع، وواجهة Liquid Glass.",
+      "iconURL": "https://raw.githubusercontent.com/azooz5959/aziztube-source/main/icon.png",
+      "tintColor": "#F54545",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": { "entitlements": [], "privacy": {} },
+      "versions": []
+    }
+  ],
+  "news": []
+}
