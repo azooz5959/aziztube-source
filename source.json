@@ -23,6 +23,15 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "13",
+          "date": "2026-12-05T16:47:04Z",
+          "localizedDescription": "سجل البحث من حسابك في يوتيوب: يظهر في تبويب البحث تحت «من سجل بحثك في يوتيوب»، وتطلع عمليات بحثك السابقة أول الاقتراحات وأنت تكتب",
+          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-13/AzizTube.ipa",
+          "size": 1167069,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "12",
           "date": "2026-12-05T16:35:04Z",
           "localizedDescription": "شريط التقدم الأحمر يقرأ تقدّمك من حساب يوتيوب كمان (لو شفت المقطع في جهاز ثاني) ويكمل من مكانك، وسجل البحث صار بعنوان وزر مسح الكل",
@@ -104,10 +113,10 @@
         }
       ],
       "version": "1.1",
-      "versionDate": "2026-12-05T16:35:04Z",
-      "versionDescription": "شريط التقدم الأحمر يقرأ تقدّمك من حساب يوتيوب كمان (لو شفت المقطع في جهاز ثاني) ويكمل من مكانك، وسجل البحث صار بعنوان وزر مسح الكل",
-      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-12/AzizTube.ipa",
-      "size": 1154991
+      "versionDate": "2026-12-05T16:47:04Z",
+      "versionDescription": "سجل البحث من حسابك في يوتيوب: يظهر في تبويب البحث تحت «من سجل بحثك في يوتيوب»، وتطلع عمليات بحثك السابقة أول الاقتراحات وأنت تكتب",
+      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-13/AzizTube.ipa",
+      "size": 1167069
     }
   ],
   "news": []
