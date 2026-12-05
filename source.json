@@ -23,6 +23,15 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "7",
+          "date": "2026-12-05T12:55:40Z",
+          "localizedDescription": "المقاطع المقترحة تحت المشغّل صارت مشابهة للمقطع نفسه",
+          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-7/AzizTube.ipa",
+          "size": 790265,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "6",
           "date": "2026-12-05T12:48:45Z",
           "localizedDescription": "الصفحة الرئيسية صارت مخصصة: مقاطع قريبة من اللي تشوفه مع اقتراحات حسابك، وتتجدد كل مرة",
@@ -50,10 +59,10 @@
         }
       ],
       "version": "1.1",
-      "versionDate": "2026-12-05T12:48:45Z",
-      "versionDescription": "الصفحة الرئيسية صارت مخصصة: مقاطع قريبة من اللي تشوفه مع اقتراحات حسابك، وتتجدد كل مرة",
-      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-6/AzizTube.ipa",
-      "size": 788864
+      "versionDate": "2026-12-05T12:55:40Z",
+      "versionDescription": "المقاطع المقترحة تحت المشغّل صارت مشابهة للمقطع نفسه",
+      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-7/AzizTube.ipa",
+      "size": 790265
     }
   ],
   "news": []
