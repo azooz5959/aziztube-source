@@ -23,6 +23,15 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "10",
+          "date": "2026-12-05T15:53:19Z",
+          "localizedDescription": "حظر المحتوى مثل BlockTube: كلمات في العناوين والتعليقات (وتعابير نمطية)، حظر قنوات ومعلّقين، حدود لمدة المقطع، إخفاء Shorts، قفل برمز، ونقل القواعد بين الماك والآيفون",
+          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-10/AzizTube.ipa",
+          "size": 1236069,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "9",
           "date": "2026-12-05T15:31:38Z",
           "localizedDescription": "تعليقات كاملة (ردود، إعجاب، كتابة، ترتيب)، قوائم تشغيل خاصة وقائمة انتظار، معاينة عند السحب، الذهاب للقناة من أي فيديو",
@@ -77,10 +86,10 @@
         }
       ],
       "version": "1.1",
-      "versionDate": "2026-12-05T15:31:38Z",
-      "versionDescription": "تعليقات كاملة (ردود، إعجاب، كتابة، ترتيب)، قوائم تشغيل خاصة وقائمة انتظار، معاينة عند السحب، الذهاب للقناة من أي فيديو",
-      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-9/AzizTube.ipa",
-      "size": 1159400
+      "versionDate": "2026-12-05T15:53:19Z",
+      "versionDescription": "حظر المحتوى مثل BlockTube: كلمات في العناوين والتعليقات (وتعابير نمطية)، حظر قنوات ومعلّقين، حدود لمدة المقطع، إخفاء Shorts، قفل برمز، ونقل القواعد بين الماك والآيفون",
+      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-10/AzizTube.ipa",
+      "size": 1236069
     }
   ],
   "news": []
