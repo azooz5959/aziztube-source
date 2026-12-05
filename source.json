@@ -23,6 +23,15 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "12",
+          "date": "2026-12-05T16:35:04Z",
+          "localizedDescription": "شريط التقدم الأحمر يقرأ تقدّمك من حساب يوتيوب كمان (لو شفت المقطع في جهاز ثاني) ويكمل من مكانك، وسجل البحث صار بعنوان وزر مسح الكل",
+          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-12/AzizTube.ipa",
+          "size": 1154991,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "11",
           "date": "2026-12-05T15:58:58Z",
           "localizedDescription": "حذف Shorts نهائيًا: لا تبويب ولا رف في البحث ولا فلتر ولا تبويب في صفحة القناة",
@@ -95,10 +104,10 @@
         }
       ],
       "version": "1.1",
-      "versionDate": "2026-12-05T15:58:58Z",
-      "versionDescription": "حذف Shorts نهائيًا: لا تبويب ولا رف في البحث ولا فلتر ولا تبويب في صفحة القناة",
-      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-11/AzizTube.ipa",
-      "size": 1147394
+      "versionDate": "2026-12-05T16:35:04Z",
+      "versionDescription": "شريط التقدم الأحمر يقرأ تقدّمك من حساب يوتيوب كمان (لو شفت المقطع في جهاز ثاني) ويكمل من مكانك، وسجل البحث صار بعنوان وزر مسح الكل",
+      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-12/AzizTube.ipa",
+      "size": 1154991
     }
   ],
   "news": []
