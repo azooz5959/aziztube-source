@@ -8,7 +8,7 @@
   "apps": [
     {
       "name": "AzizTube",
-      "bundleIdentifier": "app.aziztube.ios",
+      "bundleIdentifier": "com.aziztube.ios",
       "developerName": "Aziz",
       "subtitle": "يوتيوب بدون إعلانات، تشغيل بالخلفية، تحميل",
       "localizedDescription": "عزيز تيوب: بدون إعلانات، تشغيل في الخلفية، صورة داخل صورة، تحميل المقاطع، وواجهة Liquid Glass.",
@@ -18,105 +18,26 @@
       "screenshots": [],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "AzizTube saves the videos you download to your Photos library."
+        }
       },
       "versions": [
         {
-          "version": "1.1",
-          "buildVersion": "13",
-          "date": "2026-12-05T16:47:04Z",
-          "localizedDescription": "سجل البحث من حسابك في يوتيوب: يظهر في تبويب البحث تحت «من سجل بحثك في يوتيوب»، وتطلع عمليات بحثك السابقة أول الاقتراحات وأنت تكتب",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-13/AzizTube.ipa",
-          "size": 1167069,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "12",
-          "date": "2026-12-05T16:35:04Z",
-          "localizedDescription": "شريط التقدم الأحمر يقرأ تقدّمك من حساب يوتيوب كمان (لو شفت المقطع في جهاز ثاني) ويكمل من مكانك، وسجل البحث صار بعنوان وزر مسح الكل",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-12/AzizTube.ipa",
-          "size": 1154991,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "11",
-          "date": "2026-12-05T15:58:58Z",
-          "localizedDescription": "حذف Shorts نهائيًا: لا تبويب ولا رف في البحث ولا فلتر ولا تبويب في صفحة القناة",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-11/AzizTube.ipa",
-          "size": 1147394,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "10",
-          "date": "2026-12-05T15:53:19Z",
-          "localizedDescription": "حظر المحتوى مثل BlockTube: كلمات في العناوين والتعليقات (وتعابير نمطية)، حظر قنوات ومعلّقين، حدود لمدة المقطع، إخفاء Shorts، قفل برمز، ونقل القواعد بين الماك والآيفون",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-10/AzizTube.ipa",
-          "size": 1236069,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
+          "version": "1.0.1",
           "buildVersion": "9",
-          "date": "2026-12-05T15:31:38Z",
-          "localizedDescription": "تعليقات كاملة (ردود، إعجاب، كتابة، ترتيب)، قوائم تشغيل خاصة وقائمة انتظار، معاينة عند السحب، الذهاب للقناة من أي فيديو",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-9/AzizTube.ipa",
-          "size": 1159400,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "8",
-          "date": "2026-12-05T15:18:51Z",
-          "localizedDescription": "Shorts، صفحات القنوات، الفصول، الترجمة، تكرار المقطع، مؤقت النوم، اقتراحات وفلاتر البحث",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-8/AzizTube.ipa",
-          "size": 1022820,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "7",
-          "date": "2026-12-05T12:55:40Z",
-          "localizedDescription": "المقاطع المقترحة تحت المشغّل صارت مشابهة للمقطع نفسه",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-7/AzizTube.ipa",
-          "size": 790265,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "6",
-          "date": "2026-12-05T12:48:45Z",
-          "localizedDescription": "الصفحة الرئيسية صارت مخصصة: مقاطع قريبة من اللي تشوفه مع اقتراحات حسابك، وتتجدد كل مرة",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-6/AzizTube.ipa",
-          "size": 788864,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "5",
-          "date": "2026-12-04T16:23:42Z",
-          "localizedDescription": "إصلاح اختيار الجودة، الصوت العربي تلقائيًا، تسجيل المشاهدة في سجل يوتيوب، إصلاحات في المشغّل والواجهة",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-5/AzizTube.ipa",
-          "size": 780866,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "4",
-          "date": "2026-12-04T16:03:43Z",
-          "localizedDescription": "بدون إعلانات، تشغيل بالخلفية، PiP، تحميل، Liquid Glass",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-4/AzizTube.ipa",
-          "size": 764426,
+          "date": "2026-12-09T08:35:47Z",
+          "localizedDescription": "أضفنا اختيار مسار الصوت في المشغّل. بدّل بين الصوت الأصلي والدبلجة المتوفرة للمقطع.",
+          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.0.1-audio-9/AzizTube-1.0.1.ipa",
+          "size": 3862237,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.1",
-      "versionDate": "2026-12-05T16:47:04Z",
-      "versionDescription": "سجل البحث من حسابك في يوتيوب: يظهر في تبويب البحث تحت «من سجل بحثك في يوتيوب»، وتطلع عمليات بحثك السابقة أول الاقتراحات وأنت تكتب",
-      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1-13/AzizTube.ipa",
-      "size": 1167069
+      "version": "1.0.1",
+      "versionDate": "2026-12-09T08:35:47Z",
+      "versionDescription": "أضفنا اختيار مسار الصوت في المشغّل. بدّل بين الصوت الأصلي والدبلجة المتوفرة للمقطع.",
+      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.0.1-audio-9/AzizTube-1.0.1.ipa",
+      "size": 3862237
     }
   ],
   "news": []
