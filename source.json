@@ -8,7 +8,7 @@
   "apps": [
     {
       "name": "AzizTube",
-      "bundleIdentifier": "app.aziztube.ios",
+      "bundleIdentifier": "com.aziztube.ios",
       "developerName": "Aziz",
       "subtitle": "يوتيوب بدون إعلانات، تشغيل بالخلفية، تحميل",
       "localizedDescription": "عزيز تيوب: بدون إعلانات، تشغيل في الخلفية، صورة داخل صورة، تحميل المقاطع، وواجهة Liquid Glass.",
@@ -18,33 +18,26 @@
       "screenshots": [],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "AzizTube saves the videos you download to your Photos library."
+        }
       },
       "versions": [
         {
-          "version": "1.1.3",
-          "buildVersion": "16",
-          "date": "2026-12-09T09:15:01Z",
-          "localizedDescription": "إصلاح تحميل الرئيسية مع اقتراحات عامة وقائمة مضمّنة عند تعذّر الاتصال.",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1.3-16/AzizTube-1.1.3.ipa",
-          "size": 1196806,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.2",
-          "buildVersion": "15",
-          "date": "2026-12-09T09:08:22Z",
-          "localizedDescription": "اختيار مسار الصوت من إعدادات المشغّل. قوائم Mix في الرئيسية وتحت الفيديو، ودعم لصق رابط Mix في البحث.",
-          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1.2-15/AzizTube-1.1.2.ipa",
-          "size": 1193118,
+          "version": "1.0.1",
+          "buildVersion": "9",
+          "date": "2026-12-09T08:35:47Z",
+          "localizedDescription": "أضفنا اختيار مسار الصوت في المشغّل. بدّل بين الصوت الأصلي والدبلجة المتوفرة للمقطع.",
+          "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.0.1-audio-9/AzizTube-1.0.1.ipa",
+          "size": 3862237,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.1.3",
-      "versionDate": "2026-12-09T09:15:01Z",
-      "versionDescription": "إصلاح تحميل الرئيسية مع اقتراحات عامة وقائمة مضمّنة عند تعذّر الاتصال.",
-      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.1.3-16/AzizTube-1.1.3.ipa",
-      "size": 1196806
+      "version": "1.0.1",
+      "versionDate": "2026-12-09T08:35:47Z",
+      "versionDescription": "أضفنا اختيار مسار الصوت في المشغّل. بدّل بين الصوت الأصلي والدبلجة المتوفرة للمقطع.",
+      "downloadURL": "https://github.com/azooz5959/aziztube-source/releases/download/v1.0.1-audio-9/AzizTube-1.0.1.ipa",
+      "size": 3862237
     }
   ],
   "news": []
